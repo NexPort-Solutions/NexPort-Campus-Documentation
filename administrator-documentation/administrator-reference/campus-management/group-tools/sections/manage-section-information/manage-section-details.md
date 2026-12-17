@@ -40,4 +40,6 @@ Step 10:  In the **Description** box, use the [Rich Text Editor](https://www.nex
 
 Step 11:  Click **Save**.  The section details are saved.
 
+To configure banner images, fallback color, and learner-facing preview settings for this section, see [Look and Feel Settings](look-and-feel-settings.md).
+
 #### &#x20;© NexPort Solutions 2022. All Rights Reserved.

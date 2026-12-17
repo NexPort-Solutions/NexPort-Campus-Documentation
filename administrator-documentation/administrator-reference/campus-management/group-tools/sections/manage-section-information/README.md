@@ -10,6 +10,10 @@ You can also set section certificates, assign a user as an instructor, and add f
 [manage-section-details.md](manage-section-details.md)
 {% endcontent-ref %}
 
+{% content-ref url="look-and-feel-settings.md" %}
+[look-and-feel-settings.md](look-and-feel-settings.md)
+{% endcontent-ref %}
+
 {% content-ref url="configure-section-settings.md" %}
 [configure-section-settings.md](configure-section-settings.md)
 {% endcontent-ref %}

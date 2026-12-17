@@ -23,6 +23,10 @@ On the <mark style="color:blue;">**Training Plan**</mark> page, you can do the f
 [modify-training-plan.md](modify-training-plan.md)
 {% endcontent-ref %}
 
+{% content-ref url="../../group-tools/sections/manage-section-information/look-and-feel-settings.md" %}
+[look-and-feel-settings.md](../../group-tools/sections/manage-section-information/look-and-feel-settings.md)
+{% endcontent-ref %}
+
 {% content-ref url="manage-training-plan-enrollment.md" %}
 [manage-training-plan-enrollment.md](manage-training-plan-enrollment.md)
 {% endcontent-ref %}

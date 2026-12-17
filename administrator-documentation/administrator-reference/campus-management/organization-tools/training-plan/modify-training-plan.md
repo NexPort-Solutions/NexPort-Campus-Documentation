@@ -23,6 +23,8 @@ description: >-
 
 <mark style="color:blue;">**Step 3:**</mark> Modify the values in the <mark style="color:blue;">**Palette**</mark> tab, <mark style="color:blue;">**Details**</mark> tab, <mark style="color:blue;">**Prerequisites**</mark> tab, <mark style="color:blue;">**Edit Grade Point Scale**</mark> tab, <mark style="color:blue;">**Certificates**</mark> tab, and <mark style="color:blue;">**Options**</mark> tab.
 
+To configure banner images, fallback color, learner preview surfaces, and per-surface alignment for a training plan, use the **Look and Feel** tab. For the shared workflow, see [Look and Feel Settings](../../group-tools/sections/manage-section-information/look-and-feel-settings.md).
+
 ## Add requirements using the palette
 
 A training plan enrollment is considered complete when all requirements have been met by the student. You can create categories, sections, electives and/or transcripts, and then add those as requirements in this area, as mentioned in the following table.
