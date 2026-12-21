@@ -1,21 +1,13 @@
 ---
-description: >-
-  You can modify question bank details if you need to modify the question bank
-  properties.
+description: Update a question bank’s name or description, or export the bank as a spreadsheet.
 ---
 
-# Modify Question Bank details
+# Modify Question Bank Details
 
-## **To modify question bank details**
+1. [Open the question bank](README.md) and select **Details**.
+2. Update **Name** or **Description**.
+3. Select **Save** to apply your changes. Select **Reset** to discard unsaved changes to the bank details.
 
-<mark style="color:blue;">**Step 1:**</mark>  Click the <mark style="color:blue;">**Details**</mark> tab.
+To download a copy of the bank, select **Export as Excel Spreadsheet**.
 
-<mark style="color:blue;">**Step 2:**</mark>  The <mark style="color:blue;">**Details**</mark> page is displayed.
-
-![](/.gitbook/assets/Details_tab.png)
-
-<mark style="color:blue;">**Step 3:**</mark>  Modify the values.
-
-<mark style="color:blue;">**Step 4:**</mark>  Click <mark style="color:blue;">**Save**</mark>.  The question bank details are updated and saved.
-
-#### © NexPort Solutions 2022. All Rights Reserved.
+![Export as Excel Spreadsheet, Save, and Reset on the Details tab](../../../../../../assets/question-bank-editing/question-bank-details.jpg)

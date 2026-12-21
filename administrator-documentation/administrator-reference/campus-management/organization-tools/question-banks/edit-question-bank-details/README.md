@@ -1,37 +1,16 @@
 ---
-description: >-
-  You can add, modify, or delete questions from a question bank. You can also
-  upload multiple questions and modify the question bank details.
+description: Open a question bank to edit its details, manage its questions, or import questions in bulk.
 ---
 
-# Edit Question Bank details
+# Edit Question Bank Details
 
-## **To modify question bank details**
+1. Open **Administration** and select **Manage Campus**.
+2. Select the organization that owns the bank.
+3. In **Tools**, choose **Question Banks**.
+4. Find the bank and select **Edit**, the pencil button on its row. The **Question Bank Details** page opens.
 
-<mark style="color:blue;">**Step 1:**</mark>  Click <mark style="color:blue;">**Administration**</mark> <mark style="color:blue;"></mark><mark style="color:blue;">></mark> <mark style="color:blue;"></mark><mark style="color:blue;">**Manage Campus**</mark> <mark style="color:blue;"></mark><mark style="color:blue;">></mark> <mark style="color:blue;"></mark><mark style="color:blue;">**Organization Tools**</mark> <mark style="color:blue;"></mark><mark style="color:blue;">></mark> <mark style="color:blue;"></mark><mark style="color:blue;">**Question Banks**</mark><mark style="color:blue;">.</mark>
+![Question bank row with the pencil-shaped Edit button next to the question count](../../../../../../assets/question-bank-editing/question-bank-list.jpg)
 
-<mark style="color:blue;">**Step 2:**</mark>  The <mark style="color:blue;">**Question Banks**</mark> page is displayed.
-
-<mark style="color:blue;">**Step 3:**</mark>  Click the <mark style="color:blue;">**Edit**</mark> ![](/.gitbook/assets/Edit.png) icon next to the question bank that you need to modify.
-
-![](/.gitbook/assets/Question_Banks_Edit_550x213.png)
-
-<mark style="color:blue;">**Step 4:**</mark>  The <mark style="color:blue;">**Editing \<question bank name>**</mark> page is displayed.
-
-<mark style="color:blue;">**Step 5:**</mark>  Modify the values on the <mark style="color:blue;">**Details**</mark> tab, <mark style="color:blue;">**Questions**</mark> tab, <mark style="color:blue;">**Edit Question**</mark> tab, and <mark style="color:blue;">**Upload Questions**</mark> tab.
-
-In this section, you can do the following:
-
-{% content-ref url="modify-question-bank-details.md" %}
-[modify-question-bank-details.md](modify-question-bank-details.md)
-{% endcontent-ref %}
-
-{% content-ref url="manage-question-details.md" %}
-[manage-question-details.md](manage-question-details.md)
-{% endcontent-ref %}
-
-{% content-ref url="modify-questions.md" %}
-[modify-questions.md](modify-questions.md)
-{% endcontent-ref %}
-
-#### © NexPort Solutions 2022. All Rights Reserved.
+- [Modify Question Bank Details](modify-question-bank-details.md) to update the bank’s name or description.
+- [Manage Question Details](manage-question-details.md) to add, edit, reorder, disable, or re-enable questions. Start on the **Questions** tab. The **Edit Question** tab opens when you add or edit a question.
+- [Upload a Question Bank](../upload-question-bank.md) to import questions in bulk from the **Upload Questions** tab.
