@@ -252,6 +252,7 @@
     * [Bulk Upload Users](administrator-documentation/administrator-reference/user-management/upload-users.md)
     * [Delete a User](administrator-documentation/administrator-reference/user-management/delete-a-user.md)
     * [Manage Enrollments](administrator-documentation/administrator-reference/user-management/manage-enrollments/README.md)
+      * [Enrollment Management](administrator-documentation/administrator-reference/user-management/manage-enrollments/enrollment-management.md)
       * [Section Enrollment](administrator-documentation/administrator-reference/user-management/manage-enrollments/section-enrollment/README.md)
         * [View and Search Section Enrollments](administrator-documentation/administrator-reference/user-management/manage-enrollments/section-enrollment/view-and-search-section-enrollments.md)
         * [Add a Section Enrollment](administrator-documentation/administrator-reference/user-management/manage-enrollments/section-enrollment/add-a-section-enrollment.md)

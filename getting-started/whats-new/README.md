@@ -6,6 +6,8 @@ coverY: 0
 
 # What's New?
 
+In NexPort Campus 7.0.0, [Enrollment Management](../../administrator-documentation/administrator-reference/user-management/manage-enrollments/enrollment-management.md) brings cross-organization enrollment search, transcript history, and CSV and Excel exports into one workspace.
+
 {% content-ref url="external-sign-in-and-connected-app-updates.md" %}
 [external-sign-in-and-connected-app-updates.md](external-sign-in-and-connected-app-updates.md)
 {% endcontent-ref %}
